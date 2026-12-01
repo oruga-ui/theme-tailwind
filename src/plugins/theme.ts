@@ -411,6 +411,7 @@ const tailwindConfig: OrugaConfig = {
                 "hover:bg-gray-100",
                 "dark:hover:text-gray-600",
                 "cursor-pointer",
+                "flex items-center",
             ];
             return classes.join(" ");
         },
@@ -448,7 +449,7 @@ const tailwindConfig: OrugaConfig = {
         horizontalBodyClass: "field-body basis-0 flex-grow-5",
     },
     icon: {
-        rootClass: "icon inline-flex justify-center items-center",
+        rootClass: "icon inline-flex justify-center items-center px-1",
         variantClass: "text-",
         sizeClass: (position: string): string => {
             if (position == "small") return "text-sm";
@@ -1111,7 +1112,7 @@ const tailwindConfig: OrugaConfig = {
             else if (size == "medium")
                 return "[&_.step-marker]:w-12 [&_.step-marker]:h-12 [&_.step-title]:text-base";
             else if (size == "large")
-                return "[&_.step-marker]:w-17 [&_.step-marker]:h-17 [&_.step-title]:text-lg";
+                return "[&_.step-marker]:w-15 [&_.step-marker]:h-15 [&_.step-title]:text-lg";
             return "";
         },
         stepClass:
@@ -1395,6 +1396,7 @@ const tailwindConfig: OrugaConfig = {
                 "bg-white",
                 "dark:bg-gray-800",
                 "dark:border-gray-600",
+                "text-2xl",
             ];
             return classes.join(" ");
         },
