@@ -718,8 +718,8 @@ const tailwindConfig: OrugaConfig = {
                 "flex",
                 "items-center",
                 "px-4",
-                "py-3",
-                "my-3",
+                "py-4",
+                "my-4",
                 "rounded-lg",
                 "space-x-2",
                 "duration-100",
@@ -730,7 +730,7 @@ const tailwindConfig: OrugaConfig = {
         variantClass: "is-",
         contentClass: (): string => {
             const classes = [
-                "notifictation-wrapper",
+                "notification-wrapper",
                 "flex",
                 "items-center",
                 "max-w-[95%]",
@@ -740,13 +740,13 @@ const tailwindConfig: OrugaConfig = {
             ];
             return classes.join(" ");
         },
-        bodyClass: "notifictation-content",
+        bodyClass: "notification-content",
         positionClass: "position-",
         iconClass: "media mr-3 ",
         closeClass: "close",
         noticeClass: (): string => {
             const classes = [
-                "notifictations",
+                "notifications",
                 "fixed",
                 "top-0",
                 "right-0",
