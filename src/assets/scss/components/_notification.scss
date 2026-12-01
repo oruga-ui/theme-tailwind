@@ -6,7 +6,7 @@
 /* @docs */
 
 .notification {
-    background-color: list.nth(map.get(vars.$theme-colors, "primary"), 1);
+    background-color: list.nth(map.get(vars.$theme-colors, "secondary"), 1);
     color: white;
 
     @each $name, $pair in vars.$theme-colors {
