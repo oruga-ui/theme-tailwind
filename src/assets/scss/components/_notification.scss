@@ -6,8 +6,8 @@
 /* @docs */
 
 .notification {
-    background-color: list.nth(map.get(vars.$theme-colors, "primary"), 1);
-    color: white;
+    background-color: list.nth(map.get(vars.$theme-colors, "secondary"), 2);
+    color: black;
 
     @each $name, $pair in vars.$theme-colors {
         $variant: list.nth($pair, 1);
@@ -15,6 +15,7 @@
 
         &.is-#{$name} {
             background-color: $variant;
+            color: white;
         }
     }
 }
