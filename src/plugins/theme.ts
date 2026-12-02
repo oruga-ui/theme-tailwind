@@ -733,14 +733,14 @@ const tailwindConfig: OrugaConfig = {
                 "notification-wrapper",
                 "flex",
                 "items-center",
-                "max-w-[95%]",
+                "w-full",
                 "text-left",
                 "[&_icon]:h-full",
                 "[&_icon]:mr-2",
             ];
             return classes.join(" ");
         },
-        bodyClass: "notification-content",
+        bodyClass: "notification-content w-full",
         positionClass: "position-",
         iconClass: "media mr-3 ",
         closeClass: "close",
