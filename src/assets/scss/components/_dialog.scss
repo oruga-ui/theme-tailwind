@@ -4,12 +4,12 @@
         height: 100%;
     }
 
-    .modal {
-        position: fixed;
-        z-index: 40;
+}
+.modal {
+    position: fixed;
+    z-index: 40;
 
-        .modal-content {
-            z-index: 9999;
-        }
+    .modal-content {
+        z-index: 9999;
     }
 }
