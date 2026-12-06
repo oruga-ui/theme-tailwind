@@ -196,7 +196,7 @@ const tailwindConfig: OrugaConfig = {
                 "w-[400px]",
                 "p-4",
                 "rounded-lg",
-                "shadow-xs",
+                "shadow-lg",
                 "border",
                 "border-gray-200",
                 "dark:border-gray-600",
