@@ -458,7 +458,6 @@ const tailwindConfig: OrugaConfig = {
                 "inline-flex",
                 "justify-center",
                 "items-center",
-                "px-1",
                 "shrink-0",
                 "p-0",
                 "align-middle",
