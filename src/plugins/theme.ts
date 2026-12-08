@@ -27,7 +27,7 @@ const tailwindConfig: OrugaConfig = {
                 "h-11",
                 "align-middle",
                 "gap-2",
-                "leading-none"
+                "leading-none",
             ];
             return classes.join(" ");
         },
@@ -453,7 +453,7 @@ const tailwindConfig: OrugaConfig = {
     },
     icon: {
         rootClass: (): string => {
-             const classes = [
+            const classes = [
                 "icon",
                 "inline-flex",
                 "justify-center",
@@ -463,7 +463,7 @@ const tailwindConfig: OrugaConfig = {
                 "align-middle",
                 "leading-none",
             ];
-            return classes.join(" ");;
+            return classes.join(" ");
         },
         variantClass: "text-",
         sizeClass: (position: string): string => {
