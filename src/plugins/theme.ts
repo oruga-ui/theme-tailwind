@@ -25,6 +25,9 @@ const tailwindConfig: OrugaConfig = {
                 "focus:outline-2",
                 "focus:outline-gray-500",
                 "h-11",
+                "align-middle",
+                "gap-2",
+                "leading-none",
             ];
             return classes.join(" ");
         },
@@ -449,7 +452,19 @@ const tailwindConfig: OrugaConfig = {
         horizontalBodyClass: "field-body basis-0 flex-grow-5",
     },
     icon: {
-        rootClass: "icon inline-flex justify-center items-center px-1",
+        rootClass: (): string => {
+            const classes = [
+                "icon",
+                "inline-flex",
+                "justify-center",
+                "items-center",
+                "shrink-0",
+                "p-0",
+                "align-middle",
+                "leading-none",
+            ];
+            return classes.join(" ");
+        },
         variantClass: "text-",
         sizeClass: (position: string): string => {
             if (position == "small") return "text-sm";
@@ -478,7 +493,7 @@ const tailwindConfig: OrugaConfig = {
                 "rounded-lg",
                 "shadow-xs",
                 "focus:ring-2",
-                "w-full",
+                "w-full h-full",
                 "bg-gray-50",
                 "dark:bg-gray-700",
                 "text-gray-700",
@@ -841,7 +856,7 @@ const tailwindConfig: OrugaConfig = {
                 "rounded-lg",
                 "shadow-xs",
                 "focus:ring-2",
-                "w-full",
+                "w-full h-full",
                 "!bg-gray-50",
                 "dark:!bg-gray-700",
                 "border border-gray-200",
@@ -1252,6 +1267,8 @@ const tailwindConfig: OrugaConfig = {
                 "rounded-full",
                 "text-xs",
                 "font-bold",
+                "align-middle",
+                "gap-2",
             ];
             return classes.join(" ");
         },
@@ -1265,7 +1282,7 @@ const tailwindConfig: OrugaConfig = {
         roundedClass: "rounded-full",
         badgeClass:
             "badge absolute top-0 right-0 transform translate-x-1/2 -translate-y-1/2",
-        closeClass: "delete is-small ml-2 cursor-pointer",
+        closeClass: "delete is-small cursor-pointer",
     },
     taginput: {
         rootClass:
