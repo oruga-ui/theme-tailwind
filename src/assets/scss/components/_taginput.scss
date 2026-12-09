@@ -12,16 +12,4 @@
             }
         }
     }
-
-    @each $name, $pair in vars.$theme-colors {
-        $variant-invert: list.nth($pair, 2);
-        $variant: list.nth($pair, 1);
-
-        &.is-#{$name} {
-            .tag {
-                background-color: $variant;
-                color: white;
-            }
-        }
-    }
 }
