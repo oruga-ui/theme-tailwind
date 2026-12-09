@@ -1293,12 +1293,8 @@ const tailwindConfig: OrugaConfig = {
         },
         itemClass: (): string => {
             const classes = [
-                // "tag",
                 "m-1",
                 "px-1",
-                // "rounded",
-                // "bg-gray-100",
-                // "inline-flex",
             ];
             return classes.join(" ");
         },
