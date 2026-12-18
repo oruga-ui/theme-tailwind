@@ -340,7 +340,7 @@ const tailwindConfig: OrugaConfig = {
             "box-border",
             "min-w-0",
             "max-w-[calc(100vw-2rem)]",
-            "w-[32rem]"
+            "w-[32rem]",
         ].join(" "),
         activeClass: "is-active",
         mobileClass: undefined,
