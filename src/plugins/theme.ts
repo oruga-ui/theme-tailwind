@@ -337,6 +337,10 @@ const tailwindConfig: OrugaConfig = {
             "shadow-sm",
             "backdrop:bg-black/80",
             "backdrop:backdrop-blur-sm",
+            "box-border",
+            "min-w-0",
+            "max-w-[calc(100vw-2rem)]",
+            "w-[32rem]"
         ].join(" "),
         activeClass: "is-active",
         mobileClass: undefined,
