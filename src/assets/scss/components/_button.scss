@@ -77,11 +77,6 @@
         font-size: var(--text-2xl);
     }
 
-    .icon {
-        margin-right: 0.5rem;
-        margin-left: calc(0.5rem / 2);
-    }
-
     &.is-loading:after {
         content: "";
         position: absolute;
