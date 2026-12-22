@@ -7,3 +7,9 @@ dist-ssr
 .vscode
 .idea
 .npmrc
+
+# AI files
+CLAUDE.md
+AGENTS.md
+.devcontainer
+.claude
