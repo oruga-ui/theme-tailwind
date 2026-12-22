@@ -59,7 +59,7 @@ const tailwindConfig: OrugaConfig = {
     breadcrumb: {
         rootClass:
             "breadcrumb-wrapper font-medium dark:text-gray-300 text-gray-700",
-        listClass: "breadcrumb flex",
+        listClass: "breadcrumb flex mb-4",
         variantClass: "is-",
         sizeClass: (size: string): string => {
             if (size == "small") return "text-sm";
