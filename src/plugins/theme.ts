@@ -1175,7 +1175,7 @@ const tailwindConfig: OrugaConfig = {
     },
     tabs: {
         rootClass: "tabs-wrapper",
-        contentClass: "tabs-content p-4 flex-1",
+        contentClass: "tabs-content p-4 flex-1 relative overflow-hidden",
         multilineClass: "is-multiline",
         expandedClass: "[&_.tab-link]:flex-1",
         verticalClass: "flex [&_.tabs]:block [&_.tab-link]:w-full",
