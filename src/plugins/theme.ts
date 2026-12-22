@@ -196,7 +196,7 @@ const tailwindConfig: OrugaConfig = {
                 "w-[400px]",
                 "p-4",
                 "rounded-lg",
-                "shadow-xs",
+                "shadow-lg",
                 "border",
                 "border-gray-200",
                 "dark:border-gray-600",
@@ -315,7 +315,7 @@ const tailwindConfig: OrugaConfig = {
             const classes = [
                 "timepicker-wrapper",
                 "[&_.dropdown]:w-full",
-                "[&_.dropdown-menu]:!shadow-sm",
+                "[&_.dropdown-menu]:!shadow-lg",
                 "[&_.dropdown-menu]:!w-full",
             ];
             return classes.join(" ");
@@ -334,7 +334,7 @@ const tailwindConfig: OrugaConfig = {
             "-translate-y-1/2",
             "rounded-lg",
             "border-gray-200",
-            "shadow-sm",
+            "shadow-lg",
             "backdrop:bg-black/80",
             "backdrop:backdrop-blur-sm",
         ].join(" "),
@@ -519,7 +519,7 @@ const tailwindConfig: OrugaConfig = {
                 "bg-white",
                 "dark:bg-gray-800",
                 "rounded-lg",
-                "shadow-sm",
+                "shadow-xs",
                 "min-w-48",
                 "p-2",
                 "text-gray-600",
@@ -747,7 +747,7 @@ const tailwindConfig: OrugaConfig = {
                 "border-gray-200",
                 "dark:border-gray-600",
                 "rounded-lg",
-                "shadow-sm",
+                "shadow-lg",
                 "py-4",
                 "px-8",
                 "w-auto",
@@ -898,7 +898,7 @@ const tailwindConfig: OrugaConfig = {
         contentClass: (): string => {
             const classes = [
                 "sidebar-content",
-                "shadow-sm",
+                "shadow-lg",
                 "bg-white",
                 "dark:bg-gray-800",
                 "text-gray-700",
@@ -1313,7 +1313,7 @@ const tailwindConfig: OrugaConfig = {
                 "w-auto",
                 "p-4",
                 "rounded-lg",
-                "shadow-xs",
+                "shadow-lg",
                 "border",
                 "border-gray-200",
                 "bg-white",
