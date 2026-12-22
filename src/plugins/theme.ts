@@ -376,7 +376,7 @@ const tailwindConfig: OrugaConfig = {
         activeClass: "show",
         triggerClass: "dropdown-trigger",
         disabledClass: "is-disabled opacity-50 cursor-not-allowed",
-        expandedClass: "w-full [&_.dropdown-menu]:w-full",
+        expandedClass: "w-full",
         contentBackdropClass: "dropdown-backdrop",
         menuClass: (): string => {
             const classes = [

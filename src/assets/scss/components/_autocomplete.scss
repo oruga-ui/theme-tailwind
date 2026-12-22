@@ -1,2 +1,7 @@
 /* @docs */
 /* @docs */
+.autocomplete {
+    .dropdown-menu {
+        width: anchor-size(width);
+    }
+}
