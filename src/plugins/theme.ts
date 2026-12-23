@@ -4,6 +4,8 @@ import { isTrueish } from "@oruga-ui/oruga-next";
 const tailwindConfig: OrugaConfig = {
     override: true,
     scrollClipClass: "overflow-hidden",
+    scrollKeepClass:
+        "fixed w-full bottom-0 overflow-x-hidden overflow-y-scroll",
     button: {
         rootClass: (): string => {
             const classes = [
