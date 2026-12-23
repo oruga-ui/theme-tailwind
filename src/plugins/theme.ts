@@ -349,6 +349,14 @@ const tailwindConfig: OrugaConfig = {
         mobileClass: undefined,
         teleportClass: "is-teleported",
         fullscreenClass: "is-full-screen",
+        sizeClass: (size: string, props): string => {
+            // fullscreen keeps its full width
+            if (props.fullscreen) return "";
+            if (size == "small") return "is-small !w-[30rem]";
+            else if (size == "medium") return "is-medium !w-[40rem]";
+            else if (size == "large") return "is-large !w-[60rem]";
+            return "";
+        },
         contentClass: "modal-content h-full flex flex-col rounded-lg",
         contentPositionClass: (position: string) => {
             if (position === "left") return "[&_.modal-card-body]:text-left";
