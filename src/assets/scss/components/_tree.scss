@@ -5,17 +5,39 @@
 /* @docs */
 /* @docs */
 
+$_primary: list.nth(map.get(vars.$theme-colors, "primary"), 1);
+
 .tree {
+    &.is-draggable .menu-item {
+        cursor: grab;
+    }
+
     .tree-item {
         &.is-active {
-            background-color: list.nth(
-                map.get(vars.$theme-colors, "primary"),
-                1
-            );
+            background-color: $_primary;
             color: white;
 
             .icon {
                 color: white;
+            }
+        }
+
+        &.is-dragging > .menu-item {
+            opacity: 0.5;
+        }
+
+        // drop indicator, Oruga sets the `data-drop-position` attribute
+        &.is-drop-target {
+            &[data-drop-position="before"] > .menu-item {
+                box-shadow: inset 0 2px 0 0 $_primary;
+            }
+
+            &[data-drop-position="after"] > .menu-item {
+                box-shadow: inset 0 -2px 0 0 $_primary;
+            }
+
+            &[data-drop-position="inside"] > .menu-item {
+                box-shadow: inset 0 0 0 2px $_primary;
             }
         }
     }

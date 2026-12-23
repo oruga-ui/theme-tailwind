@@ -50,15 +50,15 @@
     "update": "ncu -u"
   },
   "peerDependencies": {
-    "@oruga-ui/oruga-next": "^0.14.4"
+    "@oruga-ui/oruga-next": "^0.15.0-pre.1"
   },
   "dependencies": {
     "tailwindcss": "^4.3.3"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@oruga-ui/examples": "^0.14.4",
-    "@oruga-ui/oruga-next": "^0.14.4",
+    "@oruga-ui/examples": "^0.15.0-pre.1",
+    "@oruga-ui/oruga-next": "^0.15.0-pre.1",
     "@tailwindcss/postcss": "^4.3.3",
     "@tailwindcss/vite": "^4.3.3",
     "@tsconfig/node24": "^24.0.4",
