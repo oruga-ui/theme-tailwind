@@ -45,17 +45,15 @@
             padding-right: 2.5rem;
         }
 
-        &.input-small {
+        @at-root .select-component.input-small .select {
             font-size: var(--text-xs);
             line-height: normal;
         }
-
-        &.input-medium {
+        @at-root .select-component.input-medium .select {
             font-size: var(--text-base);
             line-height: normal;
         }
-
-        &.input-large {
+        @at-root .select-component.input-large .select {
             font-size: var(--text-2xl);
             line-height: normal;
 
