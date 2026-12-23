@@ -1,6 +1,14 @@
 <script setup lang="ts">
 import components from "@/components";
 import { RouterLink, RouterView } from "vue-router";
+import { useColorScheme, type ColorScheme } from "@/composables/useColorScheme";
+
+const { scheme } = useColorScheme();
+const schemes: { value: ColorScheme; label: string }[] = [
+    { value: "auto", label: "Auto" },
+    { value: "light", label: "Light" },
+    { value: "dark", label: "Dark" },
+];
 </script>
 
 <template>
@@ -11,10 +19,26 @@ import { RouterLink, RouterView } from "vue-router";
                     class="image__oruga"
                     src="../../oruga-tailwind.png"
                     alt="Logo Oruga Theme Tailwind" />
-                <b style="color: black">Oruga Tailwind Theme</b>
+                <b>Oruga Tailwind Theme</b>
             </RouterLink>
 
             <hr />
+
+            <div
+                class="scheme-switch"
+                role="radiogroup"
+                aria-label="Color scheme">
+                <button
+                    v-for="item in schemes"
+                    :key="item.value"
+                    type="button"
+                    role="radio"
+                    :aria-checked="scheme === item.value"
+                    :class="{ active: scheme === item.value }"
+                    @click="scheme = item.value">
+                    {{ item.label }}
+                </button>
+            </div>
 
             <RouterLink
                 v-for="component in components"
@@ -86,6 +110,35 @@ import { RouterLink, RouterView } from "vue-router";
         hr {
             width: 100%;
             margin-top: 0;
+        }
+
+        .scheme-switch {
+            display: flex;
+            flex-shrink: 0;
+            margin-bottom: 0.75rem;
+            overflow: hidden;
+            border: 1px solid var(--vp-c-divider);
+            border-radius: 6px;
+
+            button {
+                flex: 1;
+                padding: 4px 0;
+                font-size: 0.8rem;
+                font-weight: 500;
+                cursor: pointer;
+                color: var(--vp-c-text-2);
+                background: transparent;
+                border: 0;
+
+                &:hover {
+                    color: var(--vp-c-text-1);
+                }
+
+                &.active {
+                    color: var(--vp-c-brand-1);
+                    background-color: var(--vp-c-bg-soft);
+                }
+            }
         }
 
         a {

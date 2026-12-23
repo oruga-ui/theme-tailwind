@@ -4,6 +4,19 @@
     <meta charset="UTF-8" />
     <link rel="icon" href="/favicon.ico" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // apply stored color scheme early to avoid a flash of the wrong theme
+      (function () {
+        var s = localStorage.getItem("oruga-color-scheme");
+        var dark =
+          s === "dark" ||
+          (s !== "light" && matchMedia("(prefers-color-scheme: dark)").matches);
+        var r = document.documentElement;
+        r.classList.toggle("dark", dark);
+        r.classList.toggle("theme-light", !dark);
+        r.style.colorScheme = dark ? "dark" : "light";
+      })();
+    </script>
     <title>Vite App</title>
   </head>
   <body>

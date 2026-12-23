@@ -1,0 +1,11 @@
+/**********************
+*   Demo Entrypoint
+***********************/
+
+// Demo only: not part of the published theme.
+// Tailwind's default `dark` variant follows prefers-color-scheme. The demo
+// toggles a `dark` class on <html> instead (see composables/useColorScheme.ts)
+// to support forced Light / Dark next to Auto.
+@forward "theme-build";
+
+@custom-variant dark (&:where(.dark, .dark *));
