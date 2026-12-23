@@ -58,10 +58,6 @@
         &.input-large {
             font-size: var(--text-2xl);
             line-height: normal;
-
-            &.has-icon-left {
-                padding-left: 3rem;
-            }
         }
 
         &.has-arrow {
@@ -71,5 +67,9 @@
             background-position: calc(100% - 1rem * 0.5) center;
             padding-right: calc(1rem * 2);
         }
+    }
+
+    &.input-large .select.has-icons-left {
+        padding-left: 3rem;
     }
 }
