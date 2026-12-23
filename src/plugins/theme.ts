@@ -3,6 +3,7 @@ import { isTrueish } from "@oruga-ui/oruga-next";
 
 const tailwindConfig: OrugaConfig = {
     override: true,
+    scrollClipClass: "overflow-hidden",
     button: {
         rootClass: (): string => {
             const classes = [
@@ -384,7 +385,6 @@ const tailwindConfig: OrugaConfig = {
             if (position === "center") return "justify-center";
             if (position === "right") return "justify-end ";
         },
-        scrollClipClass: "is-clipped overflow-auto",
     },
     dropdown: {
         rootClass: "dropdown relative btn-group inline-block align-middle",
@@ -657,7 +657,6 @@ const tailwindConfig: OrugaConfig = {
             return classes.join(" ");
         },
         iconClass: "icon",
-        scrollClipClass: "is-clipped",
     },
     notification: {
         rootClass: (): string => {
@@ -805,7 +804,6 @@ const tailwindConfig: OrugaConfig = {
             ];
             return classes.join(" ");
         },
-        scrollClipClass: "is-clipped overflow-auto",
     },
     radio: {
         rootClass: "radio flex justify-start items-center relative inline-flex",
@@ -949,7 +947,6 @@ const tailwindConfig: OrugaConfig = {
         fullwidthClass: "!w-full",
         inlineClass: "is-inline",
         mobileClass: "is-",
-        scrollClipClass: "is-clipped",
     },
     skeleton: {
         rootClass: "skeleton flex",
@@ -1188,7 +1185,8 @@ const tailwindConfig: OrugaConfig = {
         thSortableClass:
             "cursor-pointer hover:bg-gray-100 dark:hover:bg-gray-600",
         thSortedClass: "bg-gray-100 dark:bg-gray-600 font-semibold",
-        thSortIconClass: "ml-1",
+        thSortIconClass: "ml-1 inline-flex items-center",
+        thSortPriorityClass: "sort-priority text-xs font-bold leading-none",
         thStickyClass: "sticky-th sticky left-0",
         tdStickyClass: "sticky-td sticky left-0",
         tdDetailClass:
@@ -1363,33 +1361,28 @@ const tailwindConfig: OrugaConfig = {
             const classes = [
                 "tooltip-content",
                 "shadow-lg",
-                "absolute",
-                "w-auto",
+                "overflow-visible",
+                "border-0",
                 "whitespace-nowrap",
                 "font-normal",
-                "bg-gray-700",
-                "dark:bg-gray-700",
+                "bg-(--tooltip-bg)",
                 "text-white",
                 "rounded-sm",
                 "px-3",
                 "py-1",
                 "text-sm",
                 "z-[38]",
-                "before:absolute",
-                "before:content-['']",
-                "before:pointer-events-none",
-                "before:z-[38]",
             ];
             return classes.join(" ");
         },
-        triggerClass: "tooltip-trigger w-full",
-        alwaysClass: "is-always opacity-100 visible",
-        multilineClass: "is-multiline",
-        variantClass: "is-",
-        positionClass: "is-",
+        contentVariantClass: "is-",
+        arrowClass: "tooltip-arrow",
         teleportClass: "is-teleported",
     },
     tree: {
+        draggableClass: "is-draggable",
+        itemDraggingClass: "is-dragging",
+        itemDropTargetClass: "is-drop-target",
         rootClass: "tree menu",
         listClass:
             "menu-list divide-y divide-gray-100 dark:divide-gray-600 overflow-auto",
