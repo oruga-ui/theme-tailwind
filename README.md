@@ -45,6 +45,26 @@ createApp(App).use(Oruga, tailwindConfig).mount("#app");
 
 Please note, this package can be used without importing any other Oruga styling or theme.
 
+### Dark mode
+
+The theme uses the Tailwind `dark:` variants. By default Tailwind 4 applies them via `prefers-color-scheme`, so the theme follows the system setting without further configuration.
+
+To switch the color scheme manually (Light / Dark / Auto), redefine the `dark` variant in the CSS that is processed by Tailwind together with the theme, e.g. class based:
+
+```scss
+@forward "@oruga-ui/theme-tailwind/scss/theme-build";
+
+@custom-variant dark (&:where(.dark, .dark *));
+```
+
+or attribute based:
+
+```scss
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+```
+
+Then toggle the class (or attribute) on the `<html>` element. For an automatic mode, compute it from `window.matchMedia("(prefers-color-scheme: dark)")`. Also set `color-scheme` on `<html>` so native form controls and scrollbars match.
+
 ### Customization (SASS/SCSS)
 
 <!-- Customization code goes here -->
