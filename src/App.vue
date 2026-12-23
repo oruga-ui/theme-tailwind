@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import components from "@/components";
 import { RouterLink, RouterView } from "vue-router";
+import ColorSchemeSwitch from "@/ColorSchemeSwitch.vue";
 </script>
 
 <template>
@@ -11,8 +12,10 @@ import { RouterLink, RouterView } from "vue-router";
                     class="image__oruga"
                     src="../../oruga-tailwind.png"
                     alt="Logo Oruga Theme Tailwind" />
-                <b style="color: black">Oruga Tailwind Theme</b>
+                <b>Oruga Tailwind Theme</b>
             </RouterLink>
+
+            <ColorSchemeSwitch />
 
             <hr />
 

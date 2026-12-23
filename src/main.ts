@@ -9,8 +9,8 @@ import Examples from "@oruga-ui/examples";
 // add examples styles
 import "@oruga-ui/examples/index.css";
 
-// add theme
-import "./assets/scss/theme-build.scss";
+// add theme (+ demo only: class based dark variant)
+import "./assets/scss/demo.scss";
 
 // add theme config
 import { config as tailwindConfig } from "./plugins/theme";
