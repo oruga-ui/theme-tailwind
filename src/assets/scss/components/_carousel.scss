@@ -6,10 +6,6 @@
         background-color: rgba(0, 0, 0, 0.86);
         max-height: 100vh;
         z-index: -1;
-
-        .carousel-indicator.has-background {
-            background: transparent;
-        }
     }
 
     .carousel-scene {
@@ -21,10 +17,6 @@
     }
 
     .carousel-indicator {
-        &.has-background {
-            background: white;
-        }
-
         .indicator-item {
             &:not(:last-child) {
                 margin-right: 0.5rem;
