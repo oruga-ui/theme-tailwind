@@ -421,14 +421,13 @@ const tailwindConfig: OrugaConfig = {
             const classes = [
                 "dropdown-item",
                 "rounded-lg",
-                "block",
                 "px-4",
                 "py-2",
                 "font-medium",
                 "hover:bg-gray-100",
                 "dark:hover:text-gray-600",
                 "cursor-pointer",
-                "flex items-center",
+                "flex items-center gap-2",
             ];
             return classes.join(" ");
         },
@@ -566,10 +565,9 @@ const tailwindConfig: OrugaConfig = {
             "panel-list divide-y divide-gray-100 dark:divide-gray-600 overflow-auto",
         itemClass: (): string => {
             const classes = [
-                "list-item",
                 "panel-block",
                 "rounded-lg",
-                "block",
+                "flex items-center gap-2",
                 "px-4",
                 "py-2",
                 "font-medium",
