@@ -27,7 +27,7 @@ const tailwindConfig: OrugaConfig = {
                 "focus:outline-offset-2",
                 "focus:outline-2",
                 "focus:outline-gray-500",
-                "h-11",
+                "h-12",
                 "align-middle",
                 "gap-2",
                 "leading-none",
@@ -35,7 +35,7 @@ const tailwindConfig: OrugaConfig = {
             return classes.join(" ");
         },
         sizeClass: (size: string): string => {
-            if (size == "small") return "is-small !h-2";
+            if (size == "small") return "is-small !h-10";
             else if (size == "medium") return "is-medium !h-12";
             else if (size == "large") return "is-large !h-16";
             return "";
@@ -507,14 +507,14 @@ const tailwindConfig: OrugaConfig = {
                 "rounded-lg",
                 "shadow-xs",
                 "focus:ring-2",
-                "w-full h-full",
+                "w-full",
                 "bg-gray-50",
                 "dark:bg-gray-700",
                 "text-gray-700",
                 "dark:text-gray-300",
                 "border border-gray-200",
                 "dark:border-gray-600",
-                "h-11",
+                "h-12",
             ];
 
             if (props.icon) classes.push("icon-left");
@@ -522,7 +522,7 @@ const tailwindConfig: OrugaConfig = {
             return classes.join(" ");
         },
         sizeClass: (_: string, props): string => {
-            if (props.size == "small") return "input-small [&_.input]:!h-2";
+            if (props.size == "small") return "input-small [&_.input]:!h-10";
             else if (props.size == "medium")
                 return "input-medium [&_.input]:!h-12";
             else if (props.size == "large")
@@ -868,7 +868,7 @@ const tailwindConfig: OrugaConfig = {
                 "rounded-lg",
                 "shadow-xs",
                 "focus:ring-2",
-                "w-full h-full",
+                "w-full",
                 "!bg-gray-50",
                 "dark:!bg-gray-700",
                 "border border-gray-200",
@@ -878,6 +878,7 @@ const tailwindConfig: OrugaConfig = {
                 "appearance-none",
                 "[-webkit-appearance:none]",
                 "[-moz-appearance:none]",
+                "h-12",
             ];
             // if (isTrueish(props.size)) classes.push(`input-${props.size}`);
             if (isTrueish(props.rounded)) classes.push("!rounded-3xl");
@@ -889,7 +890,7 @@ const tailwindConfig: OrugaConfig = {
             return classes.join(" ");
         },
         sizeClass: (_: string, props): string => {
-            if (props.size == "small") return "input-small [&_.select]:!h-2";
+            if (props.size == "small") return "input-small [&_.select]:!h-10";
             else if (props.size == "medium")
                 return "input-medium [&_.select]:!h-12";
             else if (props.size == "large")
